@@ -50,7 +50,7 @@ class PackageTests(unittest.TestCase):
         self.reject('link missing')
 
     def test_link_to_sibling_entry(self):
-        self.edit(E + '/SKILL.md', lambda t: t + '\n[兄弟の入口](../design-security/SKILL.md)\n')
+        self.edit(E + '/SKILL.md', lambda t: t + '\n[兄弟の入口](../decide-what-to-protect/SKILL.md)\n')
         self.reject('outside entry')
 
 
